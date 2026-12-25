@@ -1,0 +1,19 @@
+/* One address bar in layers. When the page opens, "hub" lifts out and "diagram" drops in, once. */
+.addr { position: relative; margin-top: 8px; overflow: hidden; mask: linear-gradient(90deg, #000 86%, transparent); }
+.addr img { display: block; width: 100%; height: auto; }
+.addr i { position: absolute; inset: 0; background: var(--p) 0 0 / 100% 100% no-repeat; }
+.addr .hub { transform-origin: 38.1% 21%; }
+.addr .d { --p: url(bar-dia.webp); clip-path: inset(0 var(--r) 0 var(--l)); transform-origin: calc((var(--l) + 100% - var(--r)) / 2) 60%; }
+.map { margin-top: 14px; }
+.map img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; mask: linear-gradient(#000 82%, transparent 99%); }
+.map + p { margin: 2px 0 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .addr .tail { animation: slide .5s cubic-bezier(.3, 0, .1, 1) .8s backwards; }
+  .addr .hub { animation: lift .75s cubic-bezier(.3, .1, .2, 1) .5s backwards; }
+  .addr .shade { animation: shade .75s ease-out .5s backwards; }
+  .addr .d { animation: drop .42s cubic-bezier(.3, 0, .4, 1) calc(1.05s + var(--n) * .07s) backwards; }
+  @keyframes slide { 0% { transform: translateX(-11.1%); } }
+  @keyframes lift { 0% { transform: translate(-6.4%, 41.5%) rotate(7deg); } }
+  @keyframes shade { 0% { opacity: 0; transform: translate(-6.4%, 41.5%); } }
+  @keyframes drop { 0% { opacity: 0; transform: translateY(-28%) rotate(-16deg); } 30% { opacity: 1; } 78% { transform: translateY(2.4%) rotate(1.5deg); } 100% { transform: none; } }
+}

@@ -1,0 +1,15 @@
+/* The mug is two cut-outs, body and handle. The handle joins it once when the page opens. */
+.seam .output { margin-bottom: 14px; padding: 10px 18px; }
+.mug { position: relative; margin: 16px auto 0; max-width: 520px; }
+.mug img, .mug i { display: block; width: 100%; height: auto; }
+.mug i { position: absolute; left: 68.527%; top: 24.624%; width: 26.512%; aspect-ratio: 342 / 583; background: url(handle.webp) 0 0 / 100% 100% no-repeat; }
+.kept { grid-template-columns: 4px 1fr; }
+.kept i { border-radius: 2px; }
+.kept span { white-space: nowrap; }
+.kept span + span { text-align: right; }
+@media (prefers-reduced-motion: no-preference) {
+  .mug img { animation: land .75s cubic-bezier(.3, .7, .3, 1) .35s backwards; }
+  .mug i { animation: join .85s cubic-bezier(.5, 0, .3, 1) 1.05s backwards; }
+  @keyframes land { from { transform: translateY(-26px); } }
+  @keyframes join { 0% { opacity: 0; transform: translateX(46%); } 30% { opacity: 1; } 78% { transform: translateX(-2.5%); } 100% { transform: none; } }
+}

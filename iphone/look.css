@@ -1,0 +1,9 @@
+/* The phone comes up from behind the line once when the page opens, then rests on it. */
+.before .laptop { display: block; mask: none; mix-blend-mode: multiply; }
+.before .phone { position: absolute; right: 1.600%; bottom: 0; width: 43.400%; mask: none; }
+.kept { grid-template-columns: 70fr 30fr; }
+.kept i:first-child { background: repeating-linear-gradient(90deg, var(--stamp) 0 calc((100% - 12px) / 7), var(--page) 0 calc((100% - 12px) / 7 + 2px)); }
+@media (prefers-reduced-motion: no-preference) {
+  .phone { animation: rise 1.15s cubic-bezier(.2, .85, .25, 1) .55s backwards; }
+  @keyframes rise { from { transform: translateY(101%); } }
+}

@@ -1,0 +1,6 @@
+/* Loose pieces cut from the reel. They fall once when the page opens, then rest. */
+.pc { position: absolute; width: 28px; height: 28px; background: url(pieces.png) calc(var(--n) * -28px) 0 / 168px 28px no-repeat; }
+@media (prefers-reduced-motion: no-preference) {
+  .before .pc { animation: fall 1s cubic-bezier(.5, 0, .9, .6) calc(.7s + var(--d)) backwards; }
+  @keyframes fall { 0% { opacity: 0; transform: translateY(-92px) rotate(-70deg); } 14% { opacity: 1; } 72% { transform: translateY(0) rotate(5deg); animation-timing-function: ease-out; } 86% { transform: translateY(-5px) rotate(-2deg); animation-timing-function: ease-in; } 100% { transform: none; } }
+}

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop feeding Claude whole PDFs | WhatsNext AI</title>
+<meta name="description" content="Turn a PDF into clean text before Claude reads it, with Microsoft’s free MarkItDown. Five steps for Mac and Windows.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://haseeburrahmann.github.io/clean/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WhatsNext AI">
+<meta property="og:url" content="https://haseeburrahmann.github.io/clean/">
+<meta property="og:title" content="Stop feeding Claude whole PDFs">
+<meta property="og:description" content="Turn a PDF into clean text before Claude reads it, with Microsoft’s free MarkItDown. Five steps for Mac and Windows.">
+<meta property="og:image" content="https://haseeburrahmann.github.io/clean/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/haseeb.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="stylesheet" href="look.css">
+<noscript><style>.rest { display: inline !important; }</style></noscript>
+</head>
+<body data-os="mac">
+<div class="frame">
+  <header class="hero read night">
+    <nav class="bar" aria-label="WhatsNext AI"><a href="../"><img src="../img/haseeb.webp" width="240" height="240" alt="Haseeb Mohammad">WhatsNext AI</a><a href="../">All guides</a></nav>
+    <svg class="object" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="1.200" stroke-linejoin="round" aria-hidden="true"><path fill="var(--page)" stroke-width="1.800" d="M22 8h38l14 14v34l-6 3 2 6-9-1-2 8-8-5-7 7-6-7-8 4-1-8-7 1Z"/><path d="M60 8v14h14"/><path stroke-width="1" d="M30 20H54M30 26H54"/><path stroke-width="1" d="M30 34H66M30 40H66M30 46H66"/><path stroke-width=".7" opacity=".7" d="M30 52h20M62 12l8 8M61 15l6 6"/><path fill="var(--page)" d="m30 80 6-3 2 6-6 2ZM46 84l5-2 3 5-6 2ZM62 74l6 1-2 6-5-2Z"/><path stroke="var(--blue)" fill="var(--blue)" d="m56 88 5-1 1 4-5 1ZM40 90l4-2 1 4-4 1ZM70 86l4-1 0 4-4 1Z"/></svg>
+    <p class="stamp"><span class="word">CLEAN</span></p>
+    <h1>Stop feeding Claude whole PDFs</h1>
+<p>Claude takes a picture of every page, and that eats more of your limit. MarkItDown, a free tool, sends just the words.</p>
+<a class="button go" data-source href="https://github.com/microsoft/markitdown"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg>Get MarkItDown on GitHub</a>
+<p class="small">Free, from Microsoft. 200K+ stars. Needs any Claude plan and a computer you can install apps on.</p>
+<a class="jump" href="#steps">See the 5 steps<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1.500v11M2.500 8 7 12.500 11.500 8"/></svg></a>
+  </header>
+  <main>
+<figure class="seam" data-picture>
+<div class="label"><span>Your PDF</span><code>irs-w4.pdf</code></div>
+<div class="before"><img src="form-crumbles.webp" width="1290" height="948" alt="A W-4 tax form breaking into hundreds of small pieces as it is dropped into Claude"><i class="pc" style="--n:0;left:6%;top:66%;--d:0s"></i><i class="pc" style="--n:1;left:82%;top:63%;--d:.16s"></i><i class="pc" style="--n:2;left:27%;top:65%;--d:.3s"></i><i class="pc" style="--n:3;left:64%;top:62%;--d:.42s"></i><i class="pc" style="--n:4;left:45%;top:70%;--d:.56s"></i></div>
+<div class="label after"><span>What Claude gets</span><code>irs-w4.md</code></div>
+<pre class="output">Form  W-4
+
+Department of the Treasury
+Internal Revenue Service
+
+Employee’s Withholding Certificate
+Complete Form W-4 so that your employer can withhold the correct federal income tax from your pay.
+Give Form W-4 to your employer.
+Your withholding is subject to review by the IRS.</pre>
+<figcaption>
+<p>On a typical page, that uses about a third to a half less of your limit.</p>
+<div class="kept" role="img" aria-label="On a page full of text, the words are about two thirds of the cost and the picture is about one third. MarkItDown drops the picture."><i></i><i></i><span>Words, kept</span><span>Picture, gone</span></div>
+<p class="small">Real MarkItDown output. The saving is our estimate from <a href="https://platform.claude.com/docs/en/build-with-claude/pdf-support">Anthropic’s numbers</a>, not a test.</p>
+</figcaption>
+</figure>
+
+<section id="steps">
+<h2>Try it on one PDF</h2>
+<p>It’s mostly copy and paste, on a computer.</p>
+<div class="kit"><h3>What you need</h3><ul><li>A Mac or Windows PC you can install apps on</li><li>Any Claude plan, even the free one</li><li>Our guess: 15 minutes, mostly waiting</li></ul><div class="send"><p><b>On your phone?</b> Send yourself this page and finish on your computer.</p><button class="button" type="button" data-copy-page>Copy link</button></div></div>
+<div class="os" role="group" aria-label="Your computer"><button type="button" data-set="mac" aria-pressed="true">Mac</button><button type="button" data-set="win" aria-pressed="false">Windows</button></div>
+<details><summary><h3>Paid Claude plan? Skip steps 2 to 5</h3></summary><div class="open">
+<p>Open the Claude app and click Code. Put report.pdf in a new folder. Under the message box, pick Local, then that folder, then Manual. Paste this. We haven’t tested this way yet.</p>
+<div class="cmd" data-in="Claude, Code tab"><pre>Turn report.pdf in this folder into report.md with Microsoft's free MarkItDown tool. Check what I already have first. Ask me before you install anything, and explain each step in one plain sentence. Tell me when report.md is ready.</pre><button type="button">Copy</button></div>
+</div></details>
+<ol class="steps">
+<li><svg class="dial" viewBox="0 0 56 56" fill="none" role="img" aria-label="Step 1 of 5"><circle cx="28" cy="28" r="28" fill="var(--dial)"/><g stroke="#d6d6d6"><circle cx="28" cy="28" r="25.2" stroke="#53565a" stroke-width="3"/><circle cx="28" cy="28" r="21.500" stroke-width=".7"/><g opacity=".75"><path stroke-width="0.6" d="M28.00,9.20L28.00,6.50M29.97,9.30L30.25,6.62M31.91,9.61L32.47,6.97M33.81,10.12L34.64,7.55M35.65,10.83L36.74,8.36M37.40,11.72L38.75,9.38M39.05,12.79L40.64,10.61M40.58,14.03L42.39,12.02M41.97,15.42L43.98,13.61M43.21,16.95L45.39,15.36M44.28,18.60L46.62,17.25M45.17,20.35L47.64,19.26M45.88,22.19L48.45,21.36M46.39,24.09L49.03,23.53M46.70,26.03L49.38,25.75M46.80,28.00L49.50,28.00M46.70,29.97L49.38,30.25M46.39,31.91L49.03,32.47M45.88,33.81L48.45,34.64M45.17,35.65L47.64,36.74M44.28,37.40L46.62,38.75M43.21,39.05L45.39,40.64M41.97,40.58L43.98,42.39M40.58,41.97L42.39,43.98M39.05,43.21L40.64,45.39M37.40,44.28L38.75,46.62M35.65,45.17L36.74,47.64M33.81,45.88L34.64,48.45M31.91,46.39L32.47,49.03M29.97,46.70L30.25,49.38M28.00,46.80L28.00,49.50M26.03,46.70L25.75,49.38M24.09,46.39L23.53,49.03M22.19,45.88L21.36,48.45M20.35,45.17L19.26,47.64M18.60,44.28L17.25,46.62M16.95,43.21L15.36,45.39M15.42,41.97L13.61,43.98M14.03,40.58L12.02,42.39M12.79,39.05L10.61,40.64M11.72,37.40L9.38,38.75M10.83,35.65L8.36,36.74M10.12,33.81L7.55,34.64M9.61,31.91L6.97,32.47M9.30,29.97L6.62,30.25M9.20,28.00L6.50,28.00M9.30,26.03L6.62,25.75M9.61,24.09L6.97,23.53M10.12,22.19L7.55,21.36M10.83,20.35L8.36,19.26M11.72,18.60L9.38,17.25M12.79,16.95L10.61,15.36M14.03,15.42L12.02,13.61M15.42,14.03L13.61,12.02M16.95,12.79L15.36,10.61M18.60,11.72L17.25,9.38M20.35,10.83L19.26,8.36M22.19,10.12L21.36,7.55M24.09,9.61L23.53,6.97M26.03,9.30L25.75,6.62"/><path stroke-width="1.2" d="M28.00,10.80L28.00,6.50M36.60,13.10L38.75,9.38M42.90,19.40L46.62,17.25M45.20,28.00L49.50,28.00M42.90,36.60L46.62,38.75M36.60,42.90L38.75,46.62M28.00,45.20L28.00,49.50M19.40,42.90L17.25,46.62M13.10,36.60L9.38,38.75M10.80,28.00L6.50,28.00M13.10,19.40L9.38,17.25M19.40,13.10L17.25,9.38"/></g></g><circle cx="28" cy="28" r="25.2" stroke="#2997ff" stroke-width="3" stroke-dasharray="31.67 158.34" transform="rotate(-90 28 28)"/><path stroke="var(--dial)" stroke-width="2" d="M28.00,5.80L28.00,-0.20M49.11,21.14L54.82,19.29M41.05,45.96L44.58,50.81M14.95,45.96L11.42,50.81M6.89,21.14L1.18,19.29"/><text x="28" y="34.200" fill="#fff" text-anchor="middle">1</text></svg><h3>Get a PDF ready</h3><p>Pick one that’s mostly text, not a scan. Put it in your Downloads folder and rename it “report”. If the name ends in .pdf, keep that part.</p></li>
+<li><svg class="dial" viewBox="0 0 56 56" fill="none" role="img" aria-label="Step 2 of 5"><circle cx="28" cy="28" r="28" fill="var(--dial)"/><g stroke="#d6d6d6"><circle cx="28" cy="28" r="25.2" stroke="#53565a" stroke-width="3"/><circle cx="28" cy="28" r="21.500" stroke-width=".7"/><g opacity=".75"><path stroke-width="0.6" d="M28.00,9.20L28.00,6.50M29.97,9.30L30.25,6.62M31.91,9.61L32.47,6.97M33.81,10.12L34.64,7.55M35.65,10.83L36.74,8.36M37.40,11.72L38.75,9.38M39.05,12.79L40.64,10.61M40.58,14.03L42.39,12.02M41.97,15.42L43.98,13.61M43.21,16.95L45.39,15.36M44.28,18.60L46.62,17.25M45.17,20.35L47.64,19.26M45.88,22.19L48.45,21.36M46.39,24.09L49.03,23.53M46.70,26.03L49.38,25.75M46.80,28.00L49.50,28.00M46.70,29.97L49.38,30.25M46.39,31.91L49.03,32.47M45.88,33.81L48.45,34.64M45.17,35.65L47.64,36.74M44.28,37.40L46.62,38.75M43.21,39.05L45.39,40.64M41.97,40.58L43.98,42.39M40.58,41.97L42.39,43.98M39.05,43.21L40.64,45.39M37.40,44.28L38.75,46.62M35.65,45.17L36.74,47.64M33.81,45.88L34.64,48.45M31.91,46.39L32.47,49.03M29.97,46.70L30.25,49.38M28.00,46.80L28.00,49.50M26.03,46.70L25.75,49.38M24.09,46.39L23.53,49.03M22.19,45.88L21.36,48.45M20.35,45.17L19.26,47.64M18.60,44.28L17.25,46.62M16.95,43.21L15.36,45.39M15.42,41.97L13.61,43.98M14.03,40.58L12.02,42.39M12.79,39.05L10.61,40.64M11.72,37.40L9.38,38.75M10.83,35.65L8.36,36.74M10.12,33.81L7.55,34.64M9.61,31.91L6.97,32.47M9.30,29.97L6.62,30.25M9.20,28.00L6.50,28.00M9.30,26.03L6.62,25.75M9.61,24.09L6.97,23.53M10.12,22.19L7.55,21.36M10.83,20.35L8.36,19.26M11.72,18.60L9.38,17.25M12.79,16.95L10.61,15.36M14.03,15.42L12.02,13.61M15.42,14.03L13.61,12.02M16.95,12.79L15.36,10.61M18.60,11.72L17.25,9.38M20.35,10.83L19.26,8.36M22.19,10.12L21.36,7.55M24.09,9.61L23.53,6.97M26.03,9.30L25.75,6.62"/><path stroke-width="1.2" d="M28.00,10.80L28.00,6.50M36.60,13.10L38.75,9.38M42.90,19.40L46.62,17.25M45.20,28.00L49.50,28.00M42.90,36.60L46.62,38.75M36.60,42.90L38.75,46.62M28.00,45.20L28.00,49.50M19.40,42.90L17.25,46.62M13.10,36.60L9.38,38.75M10.80,28.00L6.50,28.00M13.10,19.40L9.38,17.25M19.40,13.10L17.25,9.38"/></g></g><circle cx="28" cy="28" r="25.2" stroke="#2997ff" stroke-width="3" stroke-dasharray="63.33 158.34" transform="rotate(-90 28 28)"/><path stroke="var(--dial)" stroke-width="2" d="M28.00,5.80L28.00,-0.20M49.11,21.14L54.82,19.29M41.05,45.96L44.58,50.81M14.95,45.96L11.42,50.81M6.89,21.14L1.18,19.29"/><text x="28" y="34.200" fill="#fff" text-anchor="middle">2</text></svg><h3>Install Python&nbsp;3.14</h3><p>MarkItDown needs this free program. <span class="mac">On the <a href="https://www.python.org/downloads/latest/python3.14/">Python 3.14 page</a>, click “macOS&nbsp;installer”.</span><span class="win">On the <a href="https://www.python.org/downloads/latest/python3.14/">Python 3.14 page</a>, scroll to Files and click “Windows installer (64-bit)”, not the install manager.</span> Open the file and click through. Skip 3.15, which MarkItDown doesn’t support yet.</p></li>
+<li><svg class="dial" viewBox="0 0 56 56" fill="none" role="img" aria-label="Step 3 of 5"><circle cx="28" cy="28" r="28" fill="var(--dial)"/><g stroke="#d6d6d6"><circle cx="28" cy="28" r="25.2" stroke="#53565a" stroke-width="3"/><circle cx="28" cy="28" r="21.500" stroke-width=".7"/><g opacity=".75"><path stroke-width="0.6" d="M28.00,9.20L28.00,6.50M29.97,9.30L30.25,6.62M31.91,9.61L32.47,6.97M33.81,10.12L34.64,7.55M35.65,10.83L36.74,8.36M37.40,11.72L38.75,9.38M39.05,12.79L40.64,10.61M40.58,14.03L42.39,12.02M41.97,15.42L43.98,13.61M43.21,16.95L45.39,15.36M44.28,18.60L46.62,17.25M45.17,20.35L47.64,19.26M45.88,22.19L48.45,21.36M46.39,24.09L49.03,23.53M46.70,26.03L49.38,25.75M46.80,28.00L49.50,28.00M46.70,29.97L49.38,30.25M46.39,31.91L49.03,32.47M45.88,33.81L48.45,34.64M45.17,35.65L47.64,36.74M44.28,37.40L46.62,38.75M43.21,39.05L45.39,40.64M41.97,40.58L43.98,42.39M40.58,41.97L42.39,43.98M39.05,43.21L40.64,45.39M37.40,44.28L38.75,46.62M35.65,45.17L36.74,47.64M33.81,45.88L34.64,48.45M31.91,46.39L32.47,49.03M29.97,46.70L30.25,49.38M28.00,46.80L28.00,49.50M26.03,46.70L25.75,49.38M24.09,46.39L23.53,49.03M22.19,45.88L21.36,48.45M20.35,45.17L19.26,47.64M18.60,44.28L17.25,46.62M16.95,43.21L15.36,45.39M15.42,41.97L13.61,43.98M14.03,40.58L12.02,42.39M12.79,39.05L10.61,40.64M11.72,37.40L9.38,38.75M10.83,35.65L8.36,36.74M10.12,33.81L7.55,34.64M9.61,31.91L6.97,32.47M9.30,29.97L6.62,30.25M9.20,28.00L6.50,28.00M9.30,26.03L6.62,25.75M9.61,24.09L6.97,23.53M10.12,22.19L7.55,21.36M10.83,20.35L8.36,19.26M11.72,18.60L9.38,17.25M12.79,16.95L10.61,15.36M14.03,15.42L12.02,13.61M15.42,14.03L13.61,12.02M16.95,12.79L15.36,10.61M18.60,11.72L17.25,9.38M20.35,10.83L19.26,8.36M22.19,10.12L21.36,7.55M24.09,9.61L23.53,6.97M26.03,9.30L25.75,6.62"/><path stroke-width="1.2" d="M28.00,10.80L28.00,6.50M36.60,13.10L38.75,9.38M42.90,19.40L46.62,17.25M45.20,28.00L49.50,28.00M42.90,36.60L46.62,38.75M36.60,42.90L38.75,46.62M28.00,45.20L28.00,49.50M19.40,42.90L17.25,46.62M13.10,36.60L9.38,38.75M10.80,28.00L6.50,28.00M13.10,19.40L9.38,17.25M19.40,13.10L17.25,9.38"/></g></g><circle cx="28" cy="28" r="25.2" stroke="#2997ff" stroke-width="3" stroke-dasharray="95.00 158.34" transform="rotate(-90 28 28)"/><path stroke="var(--dial)" stroke-width="2" d="M28.00,5.80L28.00,-0.20M49.11,21.14L54.82,19.29M41.05,45.96L44.58,50.81M14.95,45.96L11.42,50.81M6.89,21.14L1.18,19.29"/><text x="28" y="34.200" fill="#fff" text-anchor="middle">3</text></svg><h3>Open <span class="mac">Terminal</span><span class="win">PowerShell</span></h3><p class="mac">Press Command and Space, type Terminal, press Return.</p><p class="win">Open the Start menu, type PowerShell, press Enter.</p></li>
+<li><svg class="dial" viewBox="0 0 56 56" fill="none" role="img" aria-label="Step 4 of 5"><circle cx="28" cy="28" r="28" fill="var(--dial)"/><g stroke="#d6d6d6"><circle cx="28" cy="28" r="25.2" stroke="#53565a" stroke-width="3"/><circle cx="28" cy="28" r="21.500" stroke-width=".7"/><g opacity=".75"><path stroke-width="0.6" d="M28.00,9.20L28.00,6.50M29.97,9.30L30.25,6.62M31.91,9.61L32.47,6.97M33.81,10.12L34.64,7.55M35.65,10.83L36.74,8.36M37.40,11.72L38.75,9.38M39.05,12.79L40.64,10.61M40.58,14.03L42.39,12.02M41.97,15.42L43.98,13.61M43.21,16.95L45.39,15.36M44.28,18.60L46.62,17.25M45.17,20.35L47.64,19.26M45.88,22.19L48.45,21.36M46.39,24.09L49.03,23.53M46.70,26.03L49.38,25.75M46.80,28.00L49.50,28.00M46.70,29.97L49.38,30.25M46.39,31.91L49.03,32.47M45.88,33.81L48.45,34.64M45.17,35.65L47.64,36.74M44.28,37.40L46.62,38.75M43.21,39.05L45.39,40.64M41.97,40.58L43.98,42.39M40.58,41.97L42.39,43.98M39.05,43.21L40.64,45.39M37.40,44.28L38.75,46.62M35.65,45.17L36.74,47.64M33.81,45.88L34.64,48.45M31.91,46.39L32.47,49.03M29.97,46.70L30.25,49.38M28.00,46.80L28.00,49.50M26.03,46.70L25.75,49.38M24.09,46.39L23.53,49.03M22.19,45.88L21.36,48.45M20.35,45.17L19.26,47.64M18.60,44.28L17.25,46.62M16.95,43.21L15.36,45.39M15.42,41.97L13.61,43.98M14.03,40.58L12.02,42.39M12.79,39.05L10.61,40.64M11.72,37.40L9.38,38.75M10.83,35.65L8.36,36.74M10.12,33.81L7.55,34.64M9.61,31.91L6.97,32.47M9.30,29.97L6.62,30.25M9.20,28.00L6.50,28.00M9.30,26.03L6.62,25.75M9.61,24.09L6.97,23.53M10.12,22.19L7.55,21.36M10.83,20.35L8.36,19.26M11.72,18.60L9.38,17.25M12.79,16.95L10.61,15.36M14.03,15.42L12.02,13.61M15.42,14.03L13.61,12.02M16.95,12.79L15.36,10.61M18.60,11.72L17.25,9.38M20.35,10.83L19.26,8.36M22.19,10.12L21.36,7.55M24.09,9.61L23.53,6.97M26.03,9.30L25.75,6.62"/><path stroke-width="1.2" d="M28.00,10.80L28.00,6.50M36.60,13.10L38.75,9.38M42.90,19.40L46.62,17.25M45.20,28.00L49.50,28.00M42.90,36.60L46.62,38.75M36.60,42.90L38.75,46.62M28.00,45.20L28.00,49.50M19.40,42.90L17.25,46.62M13.10,36.60L9.38,38.75M10.80,28.00L6.50,28.00M13.10,19.40L9.38,17.25M19.40,13.10L17.25,9.38"/></g></g><circle cx="28" cy="28" r="25.2" stroke="#2997ff" stroke-width="3" stroke-dasharray="126.67 158.34" transform="rotate(-90 28 28)"/><path stroke="var(--dial)" stroke-width="2" d="M28.00,5.80L28.00,-0.20M49.11,21.14L54.82,19.29M41.05,45.96L44.58,50.81M14.95,45.96L11.42,50.81M6.89,21.14L1.18,19.29"/><text x="28" y="34.200" fill="#fff" text-anchor="middle">4</text></svg><h3>Install MarkItDown</h3><p>Paste this and press <span class="mac">Return</span><span class="win">Enter</span>.</p>
+<div class="cmd mac" data-in="Terminal"><pre>python3.14 -m pip install 'markitdown[all]'</pre><button type="button">Copy</button></div>
+<div class="cmd win" data-in="PowerShell"><pre>py -3.14 -m pip install 'markitdown[all]'</pre><button type="button">Copy</button></div>
+<p class="small ok"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7.600l3.300 3.300L12 3.600"/></svg><span>Lots of text scrolls by for a few minutes. It’s done when you see “Successfully installed” near the end.</span></p></li>
+<li><svg class="dial" viewBox="0 0 56 56" fill="none" role="img" aria-label="Step 5 of 5"><circle cx="28" cy="28" r="28" fill="var(--dial)"/><g stroke="#d6d6d6"><circle cx="28" cy="28" r="25.2" stroke="#53565a" stroke-width="3"/><circle cx="28" cy="28" r="21.500" stroke-width=".7"/><g opacity=".75"><path stroke-width="0.6" d="M28.00,9.20L28.00,6.50M29.97,9.30L30.25,6.62M31.91,9.61L32.47,6.97M33.81,10.12L34.64,7.55M35.65,10.83L36.74,8.36M37.40,11.72L38.75,9.38M39.05,12.79L40.64,10.61M40.58,14.03L42.39,12.02M41.97,15.42L43.98,13.61M43.21,16.95L45.39,15.36M44.28,18.60L46.62,17.25M45.17,20.35L47.64,19.26M45.88,22.19L48.45,21.36M46.39,24.09L49.03,23.53M46.70,26.03L49.38,25.75M46.80,28.00L49.50,28.00M46.70,29.97L49.38,30.25M46.39,31.91L49.03,32.47M45.88,33.81L48.45,34.64M45.17,35.65L47.64,36.74M44.28,37.40L46.62,38.75M43.21,39.05L45.39,40.64M41.97,40.58L43.98,42.39M40.58,41.97L42.39,43.98M39.05,43.21L40.64,45.39M37.40,44.28L38.75,46.62M35.65,45.17L36.74,47.64M33.81,45.88L34.64,48.45M31.91,46.39L32.47,49.03M29.97,46.70L30.25,49.38M28.00,46.80L28.00,49.50M26.03,46.70L25.75,49.38M24.09,46.39L23.53,49.03M22.19,45.88L21.36,48.45M20.35,45.17L19.26,47.64M18.60,44.28L17.25,46.62M16.95,43.21L15.36,45.39M15.42,41.97L13.61,43.98M14.03,40.58L12.02,42.39M12.79,39.05L10.61,40.64M11.72,37.40L9.38,38.75M10.83,35.65L8.36,36.74M10.12,33.81L7.55,34.64M9.61,31.91L6.97,32.47M9.30,29.97L6.62,30.25M9.20,28.00L6.50,28.00M9.30,26.03L6.62,25.75M9.61,24.09L6.97,23.53M10.12,22.19L7.55,21.36M10.83,20.35L8.36,19.26M11.72,18.60L9.38,17.25M12.79,16.95L10.61,15.36M14.03,15.42L12.02,13.61M15.42,14.03L13.61,12.02M16.95,12.79L15.36,10.61M18.60,11.72L17.25,9.38M20.35,10.83L19.26,8.36M22.19,10.12L21.36,7.55M24.09,9.61L23.53,6.97M26.03,9.30L25.75,6.62"/><path stroke-width="1.2" d="M28.00,10.80L28.00,6.50M36.60,13.10L38.75,9.38M42.90,19.40L46.62,17.25M45.20,28.00L49.50,28.00M42.90,36.60L46.62,38.75M36.60,42.90L38.75,46.62M28.00,45.20L28.00,49.50M19.40,42.90L17.25,46.62M13.10,36.60L9.38,38.75M10.80,28.00L6.50,28.00M13.10,19.40L9.38,17.25M19.40,13.10L17.25,9.38"/></g></g><circle cx="28" cy="28" r="25.2" stroke="#2997ff" stroke-width="3" stroke-dasharray="158.34 158.34" transform="rotate(-90 28 28)"/><path stroke="var(--dial)" stroke-width="2" d="M28.00,5.80L28.00,-0.20M49.11,21.14L54.82,19.29M41.05,45.96L44.58,50.81M14.95,45.96L11.42,50.81M6.89,21.14L1.18,19.29"/><text x="28" y="34.200" fill="#fff" text-anchor="middle">5</text></svg><h3>Turn the PDF into text</h3><p>Paste this exactly as it is and press <span class="mac">Return</span><span class="win">Enter</span>.<span class="mac"> If your Mac asks to let Terminal into Downloads, say yes.</span></p>
+<div class="cmd mac" data-in="Terminal"><pre>cd ~/Downloads; python3.14 -m markitdown report.pdf -o report.md</pre><button type="button">Copy</button></div>
+<div class="cmd win" data-in="PowerShell"><pre>cd ~\Downloads; py -3.14 -m markitdown report.pdf -o report.md</pre><button type="button">Copy</button></div>
+<p class="small ok"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7.600l3.300 3.300L12 3.600"/></svg><span>If report.md is now in your Downloads, it worked.</span></p></li>
+</ol>
+<div class="done"><h3>Give Claude the new file</h3><p>It’s called <code>report.md</code>, and it’s in Downloads. Drag it into your Claude chat like any other file. To check it first, open it in <span class="mac">TextEdit</span><span class="win">Notepad</span>.</p></div>
+</section>
+
+<section>
+<h2>Tired of typing commands?</h2>
+<details><summary><h3>Free plan? Connect it to the app</h3></summary><div class="open">
+<p>This takes longer to set up, and we haven’t tested it. After that, you just name the file.</p>
+<p>These steps come from Microsoft’s own instructions.</p>
+<h3>Get these three apps</h3>
+<ul>
+<li><a href="https://claude.ai/download">Claude Desktop</a></li>
+<li><a href="https://www.docker.com/products/docker-desktop/">Docker Desktop</a>, which runs MarkItDown in its own sealed space. Keep it open.</li>
+<li><a href="https://git-scm.com/downloads">Git</a>, which downloads the code.</li>
+</ul>
+<h3>Download it and build it</h3>
+<p>Paste these one at a time. The last one takes a few minutes.</p>
+<div class="cmd" data-in="Terminal or PowerShell"><pre>git clone https://github.com/microsoft/markitdown.git</pre><button type="button">Copy</button></div>
+<div class="cmd" data-in="Terminal or PowerShell"><pre>cd markitdown/packages/markitdown-mcp</pre><button type="button">Copy</button></div>
+<div class="cmd" data-in="Terminal or PowerShell"><pre>docker build -t markitdown-mcp:latest .</pre><button type="button">Copy</button></div>
+<h3>Show Claude where it is</h3>
+<p>Make a folder called ForClaude inside Documents. Claude can read everything in it, so don’t share your whole drive.</p>
+<p>In Claude Desktop, open Settings, then Developer, then Edit Config. Paste this into the file and change YOUR-NAME to yours.</p>
+<div class="cmd mac"><pre class="keep">{
+  "mcpServers": {
+    "markitdown": {
+      "command": "docker",
+      "args": [
+        "run", "--rm", "-i", "-v",
+        "/Users/YOUR-NAME/Documents/ForClaude:/workdir",
+        "markitdown-mcp:latest"
+      ]
+    }
+  }
+}</pre><button type="button">Copy</button></div>
+<div class="cmd win"><pre class="keep">{
+  "mcpServers": {
+    "markitdown": {
+      "command": "docker",
+      "args": [
+        "run", "--rm", "-i", "-v",
+        "C:\\Users\\YOUR-NAME\\Documents\\ForClaude:/workdir",
+        "markitdown-mcp:latest"
+      ]
+    }
+  }
+}</pre><button type="button">Copy</button></div>
+<p class="small">Something already in that file? Add only the “markitdown” part inside “mcpServers”, with a comma between entries.</p>
+<h3>Restart Claude and test it</h3>
+<p>Quit Claude Desktop fully and open it again. Put a PDF in ForClaude, then paste this with your file’s name.</p>
+<div class="cmd" data-in="Terminal or PowerShell"><pre>Use markitdown to convert /workdir/report.pdf to Markdown. Then read that text, not the PDF, and give me the 5 most important points.</pre><button type="button">Copy</button></div>
+</div></details>
+</section>
+
+<section>
+<h2>When the PDF is better</h2>
+<ul class="limits">
+<li><h3>You need the charts or photos</h3><p>MarkItDown keeps only the words.</p></li>
+<li><h3>It’s a scan</h3><p>That’s a photo of text, so little or nothing comes out.</p></li>
+<li><h3>The layout is strange</h3><p>One of the four PDFs we tried came out with words run together.</p></li>
+</ul>
+</section>
+
+<section class="stuck">
+<h2>Stuck?</h2>
+<details><summary><h3>“command not found” or “not recognized”</h3></summary><div class="open"><p>Python&nbsp;3.14 isn’t installed yet, or the window was already open when you installed it. Do step 2, open a new window and try again.</p></div></details>
+<details><summary><h3>“No such file or directory”</h3></summary><div class="open"><p>The PDF isn’t in Downloads, or it isn’t called report.pdf. Fix that and do step 5 again.</p></div></details>
+<details><summary><h3>Claude Desktop can’t see it</h3></summary><div class="open"><p>Check that Docker Desktop is open. Then look at the config file, because one missing comma breaks it. Fix it and restart Claude.</p></div></details>
+<details><summary><h3>Something else?</h3></summary><div class="open"><p>Send this to Claude, ChatGPT or any AI you use. Fill in the brackets, and leave out keys and passwords.</p><div class="cmd" data-in="Any AI chat"><pre>I'm following this guide: <span data-here></span>
+I'm on step [number]. This is what I see: [paste the error].
+Explain it in plain words, then tell me the one thing to do next.</pre><button type="button">Copy</button></div></div></details>
+</section>
+  </main>
+  <footer class="night">
+    <div class="finished" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor"><circle cx="100" cy="100" r="98" fill="var(--page)" stroke="none"/><circle cx="100" cy="100" r="94" stroke="var(--blue)" stroke-width="5"/><path stroke="var(--page)" stroke-width="3" d="M100.00,10.00L100.00,2.00M185.60,72.19L193.20,69.72M152.90,172.81L157.60,179.28M47.10,172.81L42.40,179.28M14.40,72.19L6.80,69.72"/><circle cx="100" cy="100" r="86" stroke-width="1"/><g opacity=".75"><path stroke-width="0.9" d="M100.00,21.00L100.00,14.00M108.26,21.43L108.99,14.47M116.43,22.73L117.88,15.88M124.41,24.87L126.58,18.21M132.13,27.83L134.98,21.44M139.50,31.58L143.00,25.52M146.44,36.09L150.55,30.42M152.86,41.29L157.55,36.09M158.71,47.14L163.91,42.45M163.91,53.56L169.58,49.45M168.42,60.50L174.48,57.00M172.17,67.87L178.56,65.02M175.13,75.59L181.79,73.42M177.27,83.57L184.12,82.12M178.57,91.74L185.53,91.01M179.00,100.00L186.00,100.00M178.57,108.26L185.53,108.99M177.27,116.43L184.12,117.88M175.13,124.41L181.79,126.58M172.17,132.13L178.56,134.98M168.42,139.50L174.48,143.00M163.91,146.44L169.58,150.55M158.71,152.86L163.91,157.55M152.86,158.71L157.55,163.91M146.44,163.91L150.55,169.58M139.50,168.42L143.00,174.48M132.13,172.17L134.98,178.56M124.41,175.13L126.58,181.79M116.43,177.27L117.88,184.12M108.26,178.57L108.99,185.53M100.00,179.00L100.00,186.00M91.74,178.57L91.01,185.53M83.57,177.27L82.12,184.12M75.59,175.13L73.42,181.79M67.87,172.17L65.02,178.56M60.50,168.42L57.00,174.48M53.56,163.91L49.45,169.58M47.14,158.71L42.45,163.91M41.29,152.86L36.09,157.55M36.09,146.44L30.42,150.55M31.58,139.50L25.52,143.00M27.83,132.13L21.44,134.98M24.87,124.41L18.21,126.58M22.73,116.43L15.88,117.88M21.43,108.26L14.47,108.99M21.00,100.00L14.00,100.00M21.43,91.74L14.47,91.01M22.73,83.57L15.88,82.12M24.87,75.59L18.21,73.42M27.83,67.87L21.44,65.02M31.58,60.50L25.52,57.00M36.09,53.56L30.42,49.45M41.29,47.14L36.09,42.45M47.14,41.29L42.45,36.09M53.56,36.09L49.45,30.42M60.50,31.58L57.00,25.52M67.87,27.83L65.02,21.44M75.59,24.87L73.42,18.21M83.57,22.73L82.12,15.88M91.74,21.43L91.01,14.47"/><path stroke-width="2" d="M100.00,26.00L100.00,14.00M137.00,35.91L143.00,25.52M164.09,63.00L174.48,57.00M174.00,100.00L186.00,100.00M164.09,137.00L174.48,143.00M137.00,164.09L143.00,174.48M100.00,174.00L100.00,186.00M63.00,164.09L57.00,174.48M35.91,137.00L25.52,143.00M26.00,100.00L14.00,100.00M35.91,63.00L25.52,57.00M63.00,35.91L57.00,25.52"/></g></svg><svg class="object" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="1.200" stroke-linejoin="round" aria-hidden="true"><path fill="var(--page)" stroke-width="1.800" d="M22 8h38l14 14v34l-6 3 2 6-9-1-2 8-8-5-7 7-6-7-8 4-1-8-7 1Z"/><path d="M60 8v14h14"/><path stroke-width="1" d="M30 20H54M30 26H54"/><path stroke-width="1" d="M30 34H66M30 40H66M30 46H66"/><path stroke-width=".7" opacity=".7" d="M30 52h20M62 12l8 8M61 15l6 6"/><path fill="var(--page)" d="m30 80 6-3 2 6-6 2ZM46 84l5-2 3 5-6 2ZM62 74l6 1-2 6-5-2Z"/><path stroke="var(--blue)" fill="var(--blue)" d="m56 88 5-1 1 4-5 1ZM40 90l4-2 1 4-4 1ZM70 86l4-1 0 4-4 1Z"/></svg></div>
+    <p class="bye">What’s next?</p>
+    <p class="then">Take your longest PDF and hand Claude just the words.</p>
+    <p class="share">Know someone who feeds Claude whole PDFs? Send them this. <button class="button" type="button" data-copy-page>Copy link</button></p>
+    <a class="upnext" href="../ultron/"><span class="tile"><svg class="object" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="1.200" stroke-linejoin="round" aria-hidden="true"><circle cx="48" cy="42" r="30" fill="var(--page)" stroke-width="1.800"/><g stroke-width=".9" opacity=".8"><ellipse cx="48" cy="42" rx="30" ry="10"/><ellipse cx="48" cy="42" rx="30" ry="21"/><ellipse cx="48" cy="42" rx="10" ry="30"/><ellipse cx="48" cy="42" rx="21" ry="30"/><path d="M18 42h60M48 12v60"/></g><circle cx="48" cy="42" r="8.500" fill="var(--page)"/><circle cx="48" cy="42" r="5" fill="var(--blue)" stroke="none"/><path fill="var(--page)" stroke="none" d="M6 72h84v20H6z"/><path stroke="var(--blue)" stroke-width="1.800" stroke-linecap="round" d="M12 82v0M18 79v6M24 75v14M30 80v4M36 73v18M42 77v10M48 70v24M54 77v10M60 73v18M66 80v4M72 75v14M78 79v6M84 82v0"/></svg></span><span><small>Next guide</small> Say “Ultron” and your PC answers</span></a>
+    <nav class="next" aria-label="More from WhatsNext AI">
+      <a class="button" data-main href="../">All guides</a>
+      <a class="button plain" data-reel href="https://www.instagram.com/reel/DhOuQt_pBhE/" target="_blank" rel="noopener">Watch the reel</a>
+      <a class="button plain" href="https://www.instagram.com/whats.nextai/" target="_blank" rel="noopener">Follow</a>
+    </nav>
+    <details class="sources"><summary>Sources, checked December 24, 2026</summary><p class="small">Sources: <a href="https://github.com/microsoft/markitdown">MarkItDown</a>, its <a href="https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp">Claude Desktop instructions</a>, and Anthropic on <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">uploading files</a>. Checked December 24, 2026. The falling form is an illustration from our reel, and the bar shows a page full of text. We’re not affiliated with Microsoft, Anthropic or Docker.</p></details>
+  </footer>
+</div>
+<script src="../guide.js" defer></script>
+</body>
+</html>

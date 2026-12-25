@@ -1,0 +1,11 @@
+/* Three late invoices, each its own cut-out. They rise from behind the line once, oldest first. */
+.before { aspect-ratio: 1290 / 1178; }
+.before img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.due { display: grid; grid-template-columns: 1fr auto auto; gap: 7px 20px; margin-top: 12px; padding: 18px; border-radius: 18px; background: #f5f5f7; font: 400 15px/1.500 ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+.due p { grid-column: 1 / -1; margin-top: 13px; }
+.kept { grid-template-columns: 65fr 35fr; }
+@media (max-width: 479px) { .due { gap: 7px 11px; padding: 16px 14px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .before img { animation: rise .95s cubic-bezier(.2, .75, .2, 1) calc(.25s + var(--d)) backwards; }
+  @keyframes rise { from { transform: translateY(100%); } }
+}

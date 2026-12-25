@@ -1,0 +1,195 @@
+/* Guide pages, on top of styles.css. Six text sizes: title, 27, 19, 17, 15 and 15 for commands. */
+.frame { max-width: 860px; }
+[data-os=mac] .win, [data-os=win] .mac { display: none !important; }
+code, pre { font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; font-variant-ligatures: none; }
+.small { font-size: 15px; line-height: 1.450; color: var(--quiet); }
+.button { font-size: 15px; padding: 0 18px; }
+
+.hero { padding: 20px calc(var(--side) + 2px) 24px; --clock: 1130px; --mid: 210px; --fade: 178px 225px; }
+.frame { --blue: #2997ff; }
+.object { display: block; width: 88px; height: 88px; margin: 10px auto 0; color: var(--metal); }
+.read::before { content: ""; height: calc(var(--clock) * .625); background: url(img/dial.svg) center / contain no-repeat; }
+.bar { display: flex; justify-content: space-between; font-size: 15px; font-weight: 600; }
+.bar a { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; text-decoration: none; }
+.bar a + a { font-weight: 500; text-decoration: underline 1px; text-underline-offset: 5px; }
+.bar img { width: 30px; height: 30px; border-radius: 50%; box-shadow: 0 0 0 2px var(--page), 0 0 0 3px var(--metal); }
+.stamp { justify-content: center; margin-top: 10px; }
+.word { text-transform: none; }
+h1 { margin-top: 14px; font-size: clamp(29px, 9vw, 58px); line-height: 1.050; }
+.hero h1 + p { max-width: 306px; margin: 12px auto 0; color: var(--metal); text-wrap: balance; }
+.go { width: 100%; max-width: 420px; min-height: 54px; justify-content: center; gap: 10px; margin-top: 20px; border: 0; border-radius: 27px; background: var(--stamp); color: var(--on-stamp); font-size: 17px; font-weight: 600; }
+.go:hover { background: #0077ed; }
+.go svg { width: 21px; }
+.two { margin-top: 10px; background: none; color: var(--text); box-shadow: inset 0 0 0 2px var(--metal); }
+.two:hover { background: #1d1d1f; }
+.jump + .jump { margin-left: 22px; }
+.hero .small b { color: var(--text); }
+.hero .small a { color: inherit; }
+.hero .small { max-width: 44ch; margin: 12px auto 0; text-wrap: balance; }
+.jump { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; margin-top: 2px; font-weight: 600; text-decoration-color: var(--link); }
+.jump svg { width: 13px; }
+
+main { max-width: 640px; margin-inline: auto; padding-bottom: 42px; }
+h2 { display: block; margin: 0; font: 600 27px/1.150 var(--sans); letter-spacing: -.026em; text-transform: none; text-wrap: balance; }
+h2::before, h2::after { content: none; }
+h2 + p { margin-top: 8px; }
+h3 { margin: 0; font-size: 17px; line-height: 1.300; letter-spacing: -.012em; }
+h3 + p { margin-top: 4px; }
+section { padding-top: 50px; scroll-margin-top: -20px; }
+figure { margin: 0; }
+b, strong { font-weight: 600; }
+
+/* What goes in stands on the site's double line. What comes out sits below it. Each guide's own picture is in site/<word>/look.css. */
+.seam { padding-top: 24px; }
+.label { display: flex; justify-content: space-between; align-items: center; font-size: 15px; font-weight: 600; }
+.label > * + * { font-weight: 400; color: var(--quiet); }
+.before { position: relative; margin-top: 10px; overflow: hidden; }
+.before img { width: 100%; height: auto; mask: linear-gradient(90deg, transparent, #000 5% 95%, transparent); }
+.after { padding-top: 22px; background: var(--double) top / 100% 6px no-repeat; }
+.output { margin: 12px 0 0; padding: 18px; border-radius: 18px; background: #f5f5f7; font-size: 15px; line-height: 1.550; white-space: pre-wrap; }
+figcaption { margin-top: 18px; }
+figcaption .small { margin-top: 14px; }
+.kept { display: grid; grid-template-columns: 66fr 34fr; gap: 7px 3px; margin-top: 16px; font-size: 15px; line-height: 1.300; }
+.kept i { height: 12px; border-radius: 6px 2px 2px 6px; background: var(--stamp); }
+.kept i + i { border-radius: 2px 6px 6px 2px; background: repeating-linear-gradient(120deg, #a1a1a6 0 1.500px, transparent 1.500px 5px); box-shadow: inset 0 0 0 1px #a1a1a6; }
+.kept span { font-weight: 600; }
+.kept span + span { font-weight: 400; color: var(--quiet); }
+
+.kit { margin-top: 22px; border: 1px solid var(--rule); border-radius: 22px; overflow: hidden; }
+.kit h3 { padding: 18px 18px 0; }
+.kit ul { list-style: none; margin: 10px 0 0; padding: 0 18px 18px; display: grid; gap: 9px; }
+.kit li { position: relative; padding-left: 28px; line-height: 1.400; }
+.kit li::before { content: ""; position: absolute; left: 0; top: 4px; width: 14px; height: 14px; border: 1.500px solid var(--metal); border-radius: 4px; background: var(--page); }
+.kit .send { margin: 0; border: 0; border-top: 1px solid var(--rule); border-radius: 0; background: #f5f5f7; }
+/* A real screen, cut tight, with a blue ring on the thing to press. */
+.open-it { justify-self: start; margin-top: 10px; }
+.shot { margin-top: 16px !important; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--metal); border-radius: 18px; }
+.shot .codetab { display: block; width: 100%; height: auto; font-family: -apple-system, "SF Pro Text", Inter, sans-serif; }
+.shot img, .shot .codetab { max-width: 440px; }
+.shot figcaption { margin-top: 8px; }
+.shot + .small { margin-top: 12px !important; }
+.send { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; padding: 12px 12px 12px 18px; border: 1px solid var(--rule); border-radius: 22px; font-size: 15px; line-height: 1.400; }
+.send .button { flex: none; padding: 0 14px; }
+.os { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; margin-top: 12px; padding: 4px; border-radius: 26px; background: #f5f5f7; }
+.os button { min-height: 44px; border: 0; border-radius: 22px; background: none; color: var(--quiet); font-weight: 500; cursor: pointer; }
+.os [aria-pressed=true] { background: var(--text); color: #fff; font-weight: 600; }
+/* Each step is a dial. It fills as you go: step 2 of 5 is two fifths of the rim. */
+.steps { list-style: none; padding: 0; margin-top: 30px; display: grid; gap: 30px; }
+.steps > li { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 14px; align-items: center; }
+.steps > li > * { grid-column: 1 / -1; }
+.steps > li > .dial { grid-column: 1; width: 56px; height: 56px; --dial: #000; font: 700 17px/1 -apple-system, "SF Pro Text", Inter, sans-serif; }
+.steps > li > h3 { grid-column: 2; font-size: 21px; line-height: 1.200; letter-spacing: -.012em; }
+.steps > li > h3 + p, .steps > li > h3 + .mac + .win:not(.mac) { margin-top: 12px; }
+.cmd { position: relative; margin-top: 14px; border-radius: 18px; background: var(--text); color: #fff; }
+.cmd pre { padding: 18px 108px 18px 18px; font-size: 15px; line-height: 1.550; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cmd pre.keep { white-space: pre; overflow-x: auto; padding: 18px 18px 66px; }
+.cmd button { position: absolute; z-index: 1; right: 8px; top: 8px; min-width: 80px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 22px; background: #fff; color: #1d1d1f; font-size: 15px; font-weight: 600; cursor: pointer; }
+.cmd button:hover { background: #d6d6d6; }
+/* On a phone, Copy sits at the end of the last line. The empty space after the text keeps words out from under it. */
+@media (max-width: 599px) {
+  .cmd pre:not(.keep, .long) { padding: 11px 12px 11px 16px; line-height: 1.480; }
+  .cmd pre:not(.keep, .long)::after { content: ""; display: inline-block; width: 76px; height: 30px; vertical-align: middle; }
+  .cmd pre:not(.keep, .long) + button { top: auto; right: 2px; bottom: 3px; min-width: 82px; padding: 0; border: 6px solid transparent; background-clip: padding-box; }
+}
+.cmd pre.keep + button { top: auto; bottom: 8px; }
+.cmd pre.long { mask: linear-gradient(#000 45%, rgb(0 0 0 / .15)); }
+.cmd .rest { display: none; }
+.cmd.all pre.long { mask: none; }
+.cmd.all .rest { display: inline; }
+.cmd .more { position: static !important; display: block; width: 100%; min-height: 44px; margin: 0 !important; border: 0 !important; border-top: 1px solid #424245 !important; border-radius: 0 0 18px 18px; background: none !important; color: #fff; }
+.cmd .more:hover { background: #2c2c2e !important; }
+p code, li code { font-size: 15px; }
+.name { display: table; margin-top: 4px; font-weight: 600; }
+@media (max-width: 374px) { .name { letter-spacing: -.65px; } }
+/* A message or a longer command says where it goes, with Copy beside it. */
+.cmd[data-in] { padding-top: 52px; }
+.cmd[data-in]::before { content: attr(data-in); position: absolute; left: 18px; right: 110px; top: 0; height: 52px; display: flex; align-items: center; color: #d6d6d6; font-size: 15px; font-weight: 600; }
+.cmd[data-in]::after { content: ""; position: absolute; left: 0; right: 0; top: 52px; border-top: 1px solid #424245; }
+.cmd[data-in] pre { padding: 14px 18px 18px !important; }
+.cmd[data-in] pre::after { display: none !important; }
+.cmd[data-in] button:not(.more) { position: absolute !important; inset: 4px 6px auto auto !important; margin: 0 !important; min-width: 82px; padding: 0 10px !important; border: 6px solid transparent !important; background-clip: padding-box !important; }
+/* The next box for the same window needs no second heading: together they read as one panel. */
+.cmd[data-in=Ubuntu]:has(+ .cmd[data-in=Ubuntu]), .cmd[data-in=PowerShell]:has(+ .cmd[data-in=PowerShell]) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.cmd[data-in=Ubuntu] + .cmd[data-in=Ubuntu], .cmd[data-in=PowerShell] + .cmd[data-in=PowerShell] { margin-top: 1px; border-top-left-radius: 0; border-top-right-radius: 0; }
+.cmd[data-in=Ubuntu] + .cmd[data-in=Ubuntu], .cmd[data-in=PowerShell] + .cmd[data-in=PowerShell] { padding-top: 0; }
+.cmd[data-in=Ubuntu] + .cmd[data-in=Ubuntu]::before, .cmd[data-in=PowerShell] + .cmd[data-in=PowerShell]::before,
+.cmd[data-in=Ubuntu] + .cmd[data-in=Ubuntu]::after, .cmd[data-in=PowerShell] + .cmd[data-in=PowerShell]::after { display: none; }
+.cmd[data-in=Ubuntu] + .cmd[data-in=Ubuntu] pre, .cmd[data-in=PowerShell] + .cmd[data-in=PowerShell] pre { padding: 14px 94px 14px 18px !important; }
+.cmd .n { white-space: nowrap; }
+.cmd .u { word-break: break-all; }
+.cmd + .cmd { margin-top: 8px; }
+.cmd + p:not(.small), .small + p, .steps p + p:not(.small), .steps > li > details + p { margin-top: 14px; }
+.steps p + .small { margin-top: 10px; }
+.steps > li > details { margin: 14px 0 0; }
+.ok { display: grid; grid-template-columns: 16px 1fr; gap: 9px; margin-top: 12px; }
+.ok svg { width: 14px; margin-top: 4px; color: var(--stamp); }
+.done { margin-top: 34px; padding: 22px 0 0; background: var(--double) top / 100% 6px no-repeat; }
+.done h3 { font-size: 27px; line-height: 1.150; letter-spacing: -.026em; }
+.done h3 + p { margin-top: 8px; }
+p code, li code { overflow-wrap: anywhere; }
+.done + details { margin-top: 20px; }
+.done p + p { margin-top: 12px; }
+.done code { font-size: 15px; padding: 2px 6px; border-radius: 6px; background: #f5f5f7; }
+
+.limits { display: grid; gap: 14px; margin-top: 16px; }
+.limits li { padding-top: 14px; border-top: 1px solid var(--rule); }
+details { margin-top: 10px; border: 1px solid var(--rule); border-radius: 22px; }
+h2 + p + details, h2 + details { margin-top: 16px; }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 56px; padding: 7px 10px 7px 20px; border-radius: 22px; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(currentColor 0 0) center / 12px 2px no-repeat, linear-gradient(currentColor 0 0) center / 2px 12px no-repeat, #f5f5f7; }
+[open] > summary::after { background: linear-gradient(currentColor 0 0) center / 12px 2px no-repeat, #f5f5f7; }
+.open { padding: 2px 20px 22px; }
+.open h3 { margin-top: 28px; }
+.open p + p { margin-top: 12px; }
+.open ul + p, .open ol + p { margin-top: 12px; }
+.open > h3:first-child { margin-top: 0; }
+.open ol { display: grid; gap: 8px; margin-top: 8px; padding-left: 22px; }
+.open ul { display: grid; gap: 8px; margin-top: 8px; padding-left: 18px; list-style: disc; }
+.open .small { margin-top: 12px; }
+
+footer { padding: 36px var(--side) 40px; }
+/* Help sits on its own grey band, as plain rows. */
+.frame { container-type: inline-size; }
+.stuck { --half: calc(50cqw + var(--side)); margin: 50px calc(50% - var(--half)) 0; padding: 34px calc(var(--half) - 50%) 40px; background: #f5f5f7; }
+.stuck details { margin: 0; border: 0; border-radius: 0; border-top: 1px solid #d2d2d7; background: none; }
+.stuck h2 + details, .stuck h2 + p + details { margin-top: 14px; }
+.stuck details:last-child { border-bottom: 1px solid #d2d2d7; }
+.stuck summary { padding-inline: 0; }
+.stuck summary::after { background-color: #fff !important; }
+.stuck .open { padding-inline: 0; }
+main:has(> .stuck:last-child) { padding-bottom: 0; }
+
+.finished { position: relative; width: 172px; margin: 0 auto; color: var(--metal); }
+.finished > svg { display: block; width: 100%; }
+.finished .object { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; }
+.night .bye { margin: 20px auto 0; max-width: 15em; font-size: 27px; font-weight: 600; line-height: 1.160; letter-spacing: -.02em; color: #fff; text-wrap: balance; }
+.then { max-width: 19em; margin: 8px auto 0; color: var(--metal); text-wrap: balance; }
+.share { display: flex; align-items: center; justify-content: space-between; gap: 14px; max-width: 420px; margin: 22px auto 0; padding: 12px 12px 12px 18px; border: 1px solid #424245; border-radius: 22px; font-size: 15px; line-height: 1.400; text-align: left; color: var(--text); }
+.share .button { flex: none; padding: 0 14px; }
+.upnext { display: grid; grid-template-columns: 74px 1fr; align-items: center; gap: 16px; max-width: 420px; margin: 10px auto 0; padding: 12px; border: 1px solid #424245; border-radius: 22px; color: #fff; font-weight: 600; line-height: 1.300; text-align: left; text-decoration: none; }
+.upnext:hover { background: #1d1d1f; }
+.upnext .tile { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 14px; background: #1d1d1f; --page: #1d1d1f; }
+.upnext .object { width: 50px; height: 50px; margin: 0; }
+.upnext > span:last-child { min-width: 0; }
+.upnext small { display: block; margin-bottom: 3px; color: var(--quiet); font-size: 15px; font-weight: 400; }
+.sources { max-width: 420px; margin: 14px auto 0; border: 0; text-align: center; }
+.sources summary { justify-content: center; gap: 6px; min-height: 44px; padding: 0; color: var(--quiet); font-size: 15px; }
+.sources summary::after { width: 20px; height: 20px; background-size: 9px 1.500px, 1.500px 9px !important; background-color: transparent !important; }
+.sources .small { margin-top: 4px !important; }
+.next { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 18px; }
+.next .button { padding: 0 11px; }
+.next .plain { width: auto; padding: 0 11px; border-color: #53565a; }
+footer .small { max-width: 60ch; margin: 22px auto 0; }
+footer .small a { display: inline; min-height: 0; }
+
+@media (min-width: 1000px) {
+  .frame { --side: 40px; }
+  .hero { padding: 30px var(--side) 40px; --clock: 1500px; --mid: 262px; --fade: 330px 260px; }
+  h1 span { display: inline; }
+  h1 { margin-top: 18px; }
+  .hero h1 + p { max-width: 460px; }
+  h2 { font-size: 27px; }
+  h3 { margin: 0; font-size: 17px; }
+}

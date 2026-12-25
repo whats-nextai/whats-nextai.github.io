@@ -1,0 +1,19 @@
+/* Six experts at work light up one after another when the page opens, then stay on. */
+.before { margin-inline: auto; max-width: 560px; }
+.lit { position: absolute; width: 24.760%; aspect-ratio: 290 / 201; margin: -8.570% 0 0 -12.380%; background: url(expert.webp) 0 0 / 100% 100% no-repeat; }
+.runs { width: 100%; margin-top: 12px; border-collapse: collapse; line-height: 1.300; }
+.runs th { padding: 20px 0 7px; font-size: 15px; font-weight: 400; color: var(--quiet); text-align: left; }
+.runs thead th { padding-top: 0; }
+.runs td { padding: 9px 0; border-top: 1px solid var(--rule); }
+.runs td + td, .runs th + th { padding-left: 12px; text-align: right; white-space: nowrap; }
+.runs td + td { font: 400 15px/1.300 ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+.runs .no { color: var(--quiet); }
+[data-os=win] .steps .mac + .win { margin-top: 4px; }
+[data-os=win] .steps .mac + .win + .win { margin-top: 14px; }
+.kept { grid-template-columns: minmax(0, 3fr) minmax(0, 97fr); }
+.kept span { white-space: nowrap; }
+.kept span + span { justify-self: end; }
+@media (prefers-reduced-motion: no-preference) {
+  .lit { animation: light .5s ease-out calc(.5s + var(--n) * .22s) backwards; }
+  @keyframes light { 0% { opacity: 0; } 45% { opacity: 1; } 70% { opacity: .6; } 100% { opacity: 1; } }
+}

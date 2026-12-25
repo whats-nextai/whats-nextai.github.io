@@ -1,0 +1,14 @@
+/* Your voice stands on the line, the orb rises behind it, and what it does sits below. */
+.before { aspect-ratio: 390 / 278; }
+.before img { position: absolute; mask: none; }
+.before .orb { width: 86%; left: 7%; top: -6%; }
+.before .voice { width: 100%; left: 0; bottom: 0; }
+.says { margin-top: 6px; }
+.says li { padding: 11px 0; }
+.says li + li { border-top: 1px solid var(--rule); }
+.says b { display: block; }
+figcaption { margin-top: 10px; }
+@media (prefers-reduced-motion: no-preference) {
+  .orb { animation: rise 1.7s cubic-bezier(.16, .8, .3, 1) .45s backwards; }
+  @keyframes rise { from { transform: translateY(62%); } }
+}

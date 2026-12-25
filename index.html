@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsNext AI: every tool and guide from my reels</title>
+<meta name="description" content="Free AI tools and step-by-step guides from @whats.nextai. Type the word you commented and open your guide.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://haseeburrahmann.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WhatsNext AI">
+<meta property="og:url" content="https://haseeburrahmann.github.io/">
+<meta property="og:title" content="Every tool and guide from my reels">
+<meta property="og:description" content="Type the word you commented and open your free guide.">
+<meta property="og:image" content="https://haseeburrahmann.github.io/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/haseeb.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="frame">
+  <header class="hero night">
+    <img class="clock" src="img/clock.svg" width="2400" height="1500" alt="">
+    <img class="face" src="img/haseeb.webp" width="240" height="240" alt="Haseeb Mohammad">
+    <a class="handle" href="https://www.instagram.com/whats.nextai/" target="_blank" rel="noopener">@whats.nextai</a>
+    <h1>Every tool and guide <span>from my reels</span></h1>
+    <p class="rule" aria-hidden="true"><i></i></p>
+    <p class="line">AI, technology and innovation, simplified.</p>
+    <p class="note">The guides are free. If Instagram hid my DM, what you asked for is here.</p>
+  </header>
+  <main>
+    <p class="hint" id="hint"><b>Which word did you comment?</b> Type it to find your guide, like <kbd>Local</kbd></p>
+    <form class="find" role="search">
+      <div>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.500" cy="8.500" r="5.500"/><path d="M12.700 12.700 17.500 17.500"/></svg>
+        <input id="q" name="word" type="search" aria-label="The word you commented" aria-describedby="hint" placeholder="Your word" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+        <button>Find</button>
+      </div>
+    </form>
+    <h2><span id="all" aria-live="polite">All 10 guides</span></h2>
+    <div class="devices" role="group" aria-label="Show guides for">
+      <button type="button" aria-pressed="true" data-on="">Any device</button><button type="button" aria-pressed="false" data-on="windows">Windows</button><button type="button" aria-pressed="false" data-on="mac">Mac</button><button type="button" aria-pressed="false" data-on="phone">Phone</button>
+    </div>
+    <div class="none" hidden>
+      <p></p>
+      <button type="button" class="button">Show all guides</button>
+    </div>
+    <ul class="guides">
+      <li class="guide" id="claude" data-words="claude|क्लॉड|клод|certified|academy" data-on="windows mac phone">
+        <a class="reel" href="https://www.instagram.com/reel/DhTsnWZpOTJ/" target="_blank" rel="noopener" aria-label="Watch the Claude reel">
+          <img src="img/reel-claude.webp" width="540" height="960" alt="">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">Claude</span><span class="new">New</span></p>
+          <h3>Learn to build with Claude, free</h3>
+          <p>Anthropic’s own lessons in order, with a badge. The exam costs $125.</p>
+          <p class="needs">Any browser.</p>
+          <p class="go"><a class="button" href="claude/" aria-label="Open guide: Learn to build with Claude, free">Open guide</a><a class="button plain" href="https://academy.claude.com/collections/build-with-claude" target="_blank" rel="noopener" aria-label="Academy for the Claude guide"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 3.500 1.500 7.500 10 11.500l8.500-4zM5 9.300v4.200c1.400 1.300 3 2 5 2s3.600-.7 5-2V9.300M18.500 7.500v5"/></svg><span>Academy</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="clean" data-words="clean|क्लीन|клин|pdf|markitdown" data-on="windows mac">
+        <a class="reel" href="https://www.instagram.com/reel/DhOuQt_pBhE/" target="_blank" rel="noopener" aria-label="Watch the Clean reel">
+          <img src="img/reel-clean.webp" width="540" height="960" alt="">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">Clean</span></p>
+          <h3>Stop feeding Claude whole PDFs</h3>
+          <p>MarkItDown sends Claude just the words, so each PDF uses less of your limit.</p>
+          <p class="needs">Mac, Windows. Needs any Claude plan.</p>
+          <p class="go"><a class="button" href="clean/" aria-label="Open guide: Stop feeding Claude whole PDFs">Open guide</a><a class="button plain" href="https://github.com/microsoft/markitdown" target="_blank" rel="noopener" aria-label="GitHub for the Clean guide"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="ultron" data-words="ultron|अल्ट्रॉन|ультрон|альтрон|الترون|ألترون|jarvis|voice" data-on="windows">
+        <a class="reel" href="https://www.instagram.com/reel/DhJCxu6JTw6/" target="_blank" rel="noopener" aria-label="Watch the Ultron reel">
+          <img src="img/reel-ultron.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">Ultron</span></p>
+          <h3>Say “Ultron” and your PC answers</h3>
+          <p>A free voice assistant that sees your screen and clicks for you.</p>
+          <p class="needs">Windows. Easiest with a paid Claude plan.</p>
+          <p class="go"><a class="button" href="ultron/" aria-label="Open guide: Say “Ultron” and your PC answers">Open guide</a><a class="button plain" href="https://github.com/codeWithNitish01/OpenUltron" target="_blank" rel="noopener" aria-label="GitHub for the Ultron guide"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="iphone" data-words="iphone|xtool|ios|app" data-on="windows">
+        <a class="reel" href="https://www.instagram.com/reel/DhBJ37VJH35/" target="_blank" rel="noopener" aria-label="Watch the iPhone reel">
+          <img src="img/reel-iphone.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">iPhone</span></p>
+          <h3>Build iPhone apps without a Mac</h3>
+          <p>xtool builds the app on Windows and puts it on your iPhone.</p>
+          <p class="needs">Windows 11. Needs an iPhone and a cable.</p>
+          <p class="go"><a class="button" href="iphone/" aria-label="Open guide: Build iPhone apps without a Mac">Open guide</a><a class="button plain" href="https://github.com/xtool-org/xtool" target="_blank" rel="noopener" aria-label="GitHub for the iPhone guide"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="local" data-words="local|magnitude|offline" data-on="windows mac">
+        <a class="reel" href="https://www.instagram.com/reel/Dg89K3nJEkl/" target="_blank" rel="noopener" aria-label="Watch the Local reel">
+          <img src="img/reel-local.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">Local</span></p>
+          <h3>Your computer can run AI for free</h3>
+          <p>Magnitude finds AI models your computer can run, with no bill.</p>
+          <p class="needs">Mac, Windows, Linux.</p>
+          <p class="go"><a class="button" href="local/" aria-label="Open guide: Your computer can run AI for free">Open guide</a><a class="button plain" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener" aria-label="GitHub for the Local guide"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="github" data-words="github|gitdiagram|gitingest|diagram|link" data-on="windows mac phone">
+        <a class="reel" href="https://www.instagram.com/reel/Dg3fpXmpaCl/" target="_blank" rel="noopener" aria-label="Watch the GitHub reel">
+          <img src="img/reel-github.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">GitHub</span></p>
+          <h3>Change one word in any GitHub link</h3>
+          <p>Swap “hub” for “diagram” and the project draws itself as a map.</p>
+          <p class="needs">Any browser.</p>
+          <p class="go"><a class="button" href="github/" aria-label="Open guide: Change one word in any GitHub link">Open guide</a><a class="button plain" href="https://gitdiagram.com" target="_blank" rel="noopener" aria-label="Website for the GitHub guide"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.600" aria-hidden="true"><circle cx="10" cy="10" r="7.800"/><path d="M2.200 10h15.600M10 2.200c2.300 2.200 3.400 4.800 3.400 7.800S12.300 15.600 10 17.800C7.700 15.600 6.600 13 6.600 10S7.700 4.400 10 2.200z"/></svg><span>Website</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="file" data-words="file|rustyfiles|search|explorer" data-on="windows">
+        <a class="reel" href="https://www.instagram.com/reel/DgylPIwpmMZ/" target="_blank" rel="noopener" aria-label="Watch the File reel">
+          <img src="img/reel-file.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">File</span></p>
+          <h3>Find files before Windows can think</h3>
+          <p>rustyfiles searched 3.6 million files and folders in 0.38 seconds, in its maker’s own test.</p>
+          <p class="needs">Windows.</p>
+          <p class="go"><a class="button" href="file/" aria-label="Open guide: Find files before Windows can think">Open guide</a><a class="button plain" href="https://github.com/gelenmedya/rustyfiles" target="_blank" rel="noopener" aria-label="GitHub for the File guide"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="blender" data-words="blender|sculta|3d" data-on="windows mac">
+        <a class="reel" href="https://www.instagram.com/reel/DgtK4VnJ9kq/" target="_blank" rel="noopener" aria-label="Watch the Blender reel">
+          <img src="img/reel-blender.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">Blender</span></p>
+          <h3>Ask Claude for any 3D object</h3>
+          <p>Describe it, and Claude builds a real 3D file with Sculta.</p>
+          <p class="needs">Mac, Windows. Needs a paid Claude plan.</p>
+          <p class="go"><a class="button" href="blender/" aria-label="Open guide: Ask Claude for any 3D object">Open guide</a><a class="button plain" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener" aria-label="GitHub for the Blender guide"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a></p>
+        </div>
+      </li>
+      <li class="guide" id="setup" data-words="setup|small business|shop|business" data-on="windows mac">
+        <a class="reel" href="https://www.instagram.com/reel/DggxTzfggid/" target="_blank" rel="noopener" aria-label="Watch the Setup reel">
+          <img src="img/reel-setup.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">Setup</span></p>
+          <h3>Be the person who sets up Claude</h3>
+          <p>Find an owner who wants help with AI, then set up Claude with them.</p>
+          <p class="needs">Mac, Windows. Needs a paid Claude plan.</p>
+          <p class="go"><a class="button" href="setup/" aria-label="Open guide: Be the person who sets up Claude">Open guide</a></p>
+        </div>
+      </li>
+      <li class="guide" id="skill" data-words="skill|animator|animation|remotion" data-on="windows mac">
+        <a class="reel" href="https://www.instagram.com/reel/Dfi3IOoJmGB/" target="_blank" rel="noopener" aria-label="Watch the Skill reel">
+          <img src="img/reel-skill.webp" width="540" height="960" alt="" loading="lazy">
+        </a>
+        <div class="about">
+          <p class="stamp"><span class="word">Skill</span></p>
+          <h3>Make Claude think like a 3D animator</h3>
+          <p>My own free skill: Claude plans camera, light and motion first.</p>
+          <p class="needs">Mac, Windows. Needs Claude Code.</p>
+          <p class="go"><a class="button" href="https://github.com/Haseeburrahmann/3d-animator-skill" target="_blank" rel="noopener" aria-label="Get it on GitHub: Make Claude think like a 3D animator">Get it on GitHub</a></p>
+        </div>
+      </li>
+    </ul>
+  </main>
+  <footer class="night">
+    <div class="medal"><div><img src="img/haseeb-cutout.webp" width="640" height="640" alt="Haseeb Mohammad" loading="lazy"></div></div>
+    <div class="words">
+      <p class="bye">Which tool should I open up next? <em>Follow, and tell me in the comments.</em></p>
+      <p>Made by <a href="https://www.instagram.com/whats.nextai/" target="_blank" rel="noopener">@whats.nextai</a></p>
+      <p class="needs">I’m Haseeb Mohammad. I’m not affiliated with the tools here, except my own skill.</p>
+    </div>
+  </footer>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* File Explorer is still searching above the line. rustyfiles is done below it. */
+.before img, .found img { mix-blend-mode: multiply; }
+.found img { display: block; width: 100%; height: auto; mask: linear-gradient(90deg, transparent, #000 5% 95%, transparent); }
+.creep { position: absolute; left: 30.13%; top: 27.35%; width: 43.41%; height: 17.34%; background: url(green.webp) 0 0 / 100% 100% no-repeat; mix-blend-mode: multiply; }
+.found { margin-top: 8px; }
+/* The reel's tape measure, 0 to 32 seconds, to scale. Blue is rustyfiles, on the tape and in its label. */
+.race { margin-top: 16px; font-size: 15px; line-height: 1.300; }
+.race img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+.race b { display: block; }
+.best { margin: 0 0 -4px 5.47%; padding: 0 0 10px 8px; border-left: 1.500px solid var(--metal); }
+.under { display: grid; grid-template-columns: 33.900% 1fr; }
+.under .us { margin-top: -4px; padding: 13px 0 0 8px; border-left: 2px solid var(--stamp); color: var(--link); }
+.under .them { margin-right: 1.400%; color: var(--quiet); }
+.under .them b { color: var(--text); }
+.them::before { content: ""; display: block; height: 7px; margin: 4px 0 5px; border: 1.500px solid var(--metal); border-top: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .creep { animation: creep 2.3s cubic-bezier(.12, .75, .2, 1) .1s backwards; }
+  @keyframes creep { 0% { clip-path: inset(0 100% 0 0); } 38% { clip-path: inset(0 52% 0 0); } 100% { clip-path: inset(0); } }
+}
