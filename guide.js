@@ -1,5 +1,5 @@
 // The help message names the page it was copied from.
-document.querySelectorAll("[data-here]").forEach((e) => { e.textContent = location.href.split("#")[0]; });
+document.querySelectorAll("[data-here]").forEach((e) => { e.textContent = location.href.split(/[?#]/)[0]; });
 // Copy buttons and the Mac / Windows switch. Without JavaScript the Mac steps show and every command can be selected.
 const copy = (button, text, node) => {
   const label = (button.dataset.label ||= button.textContent);
@@ -15,7 +15,7 @@ document.querySelectorAll(".cmd button:not(.more)").forEach((b) => b.addEventLis
 // On a phone that can share, the button opens the phone's own share menu. Everywhere else it copies the link.
 const canShare = Boolean(navigator.share) && matchMedia("(pointer: coarse)").matches;
 document.querySelectorAll("[data-copy-page]").forEach((b) => {
-  const url = location.href.split("#")[0];
+  const url = location.href.split(/[?#]/)[0];
   if (canShare) b.textContent = "Send link";
   b.addEventListener("click", () => {
     if (!canShare) return copy(b, url);
