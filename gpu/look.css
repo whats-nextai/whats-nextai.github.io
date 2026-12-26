@@ -1,0 +1,14 @@
+/* The card stands on the line. Below it, how long one month of units lasts on each card. */
+.card { mask: none !important; }
+.hours { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 14px; font-size: 15px; line-height: 1.300; }
+.hours li { display: grid; grid-template-columns: 1fr auto; gap: 7px 12px; }
+.hours b { font-size: 17px; }
+.hours span { color: var(--quiet); }
+.hours i { grid-column: 1 / -1; width: var(--w); height: 12px; border-radius: 6px; background: var(--stamp); transform-origin: left; }
+.hours li:first-child i { background: #6e6e73; }
+@media (prefers-reduced-motion: no-preference) {
+  .card { animation: seat .8s cubic-bezier(.3, .7, .3, 1) .35s backwards; }
+  .hours i { animation: fill 1s cubic-bezier(.3, .7, .3, 1) 1.05s backwards; }
+  @keyframes seat { from { transform: translateY(-26px); } }
+  @keyframes fill { from { transform: scaleX(0); } }
+}
