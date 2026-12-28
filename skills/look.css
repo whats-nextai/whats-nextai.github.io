@@ -1,0 +1,12 @@
+/* The reel's five cards, then one bar per skill, longest first, scaled to Find Skills. */
+.seam .before img { display: block; width: 100%; height: auto; }
+.installs { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 14px; font-size: 15px; line-height: 1.300; }
+.installs li { display: grid; grid-template-columns: 1fr auto; gap: 7px 12px; }
+.installs b { font-size: 17px; }
+.installs span { color: var(--quiet); }
+.installs i { grid-column: 1 / -1; width: var(--w); height: 12px; border-radius: 6px; background: #6e6e73; transform-origin: left; }
+.installs li:first-child i { background: #1d1d1f; }
+@media (prefers-reduced-motion: no-preference) {
+  .installs i { animation: fill 1s cubic-bezier(.3, .7, .3, 1) .5s backwards; }
+  @keyframes fill { from { transform: scaleX(0); } }
+}

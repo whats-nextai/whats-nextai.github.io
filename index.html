@@ -42,7 +42,7 @@
         <button>Find</button>
       </div>
     </form>
-    <h2><span id="all" aria-live="polite">All 12 guides</span></h2>
+    <h2><span id="all" aria-live="polite">All 13 guides</span></h2>
     <div class="devices" role="group" aria-label="Show guides for">
       <button type="button" aria-pressed="true" data-on="">Any device</button><button type="button" aria-pressed="false" data-on="windows">Windows</button><button type="button" aria-pressed="false" data-on="mac">Mac</button><button type="button" aria-pressed="false" data-on="phone">Phone</button>
     </div>
@@ -51,12 +51,24 @@
       <button type="button" class="button">Show all guides</button>
     </div>
     <ul class="guides">
+      <li class="guide" id="skills" data-words="skills|skill|plugkit|claude skills|skills.sh|स्किल्स" data-on="windows mac">
+        <div class="reel">
+          <img src="img/reel-skills.webp" width="540" height="960" alt="">
+        </div>
+        <div class="about">
+          <p class="stamp"><span class="word">Skills</span><span class="new">New</span></p>
+          <h3>Teach Claude five new jobs</h3>
+          <p>One message adds the five most-installed skills of 2026. Then PlugKit can post what you make.</p>
+          <p class="needs">Mac, Windows. Needs a paid Claude plan.</p>
+          <p class="go"><a class="button" href="skills/" aria-label="Open guide: Teach Claude five new jobs">Open guide</a><a class="button plain" href="https://www.skills.sh/" target="_blank" rel="noopener" aria-label="Website for the Skills guide"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.600" aria-hidden="true"><circle cx="10" cy="10" r="7.800"/><path d="M2.200 10h15.600M10 2.200c2.300 2.200 3.400 4.800 3.400 7.800S12.300 15.600 10 17.800C7.700 15.600 6.600 13 6.600 10S7.700 4.400 10 2.200z"/></svg><span>Website</span></a></p>
+        </div>
+      </li>
       <li class="guide" id="aws" data-words="aws|amplify|amazon|vercel|supabase|hosting|एडब्ल्यूएस" data-on="windows mac">
         <a class="reel" href="https://www.instagram.com/reel/DhcLKFIJzmC/" target="_blank" rel="noopener" aria-label="Watch the AWS reel">
           <img src="img/reel-aws.webp" width="540" height="960" alt="">
         </a>
         <div class="about">
-          <p class="stamp"><span class="word">AWS</span><span class="new">New</span></p>
+          <p class="stamp"><span class="word">AWS</span></p>
           <h3>Put your app online for free</h3>
           <p>Claude sets up Amazon’s new Amplify, builds your page and hands you the link.</p>
           <p class="needs">Mac, Windows. Needs a paid Claude plan, or an app on GitHub.</p>
@@ -65,7 +77,7 @@
       </li>
       <li class="guide" id="gpu" data-words="gpu|gemini|colab|g4|nvidia|जीपीयू" data-on="windows mac">
         <a class="reel" href="https://www.instagram.com/reel/DhZxTDYJOEB/" target="_blank" rel="noopener" aria-label="Watch the GPU reel">
-          <img src="img/reel-gpu.webp" width="540" height="960" alt="">
+          <img src="img/reel-gpu.webp" width="540" height="960" alt="" loading="lazy">
         </a>
         <div class="about">
           <p class="stamp"><span class="word">GPU</span></p>
