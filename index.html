@@ -42,7 +42,7 @@
         <button>Find</button>
       </div>
     </form>
-    <h2><span id="all" aria-live="polite">All 13 guides</span></h2>
+    <h2><span id="all" aria-live="polite">All 14 guides</span></h2>
     <div class="devices" role="group" aria-label="Show guides for">
       <button type="button" aria-pressed="true" data-on="">Any device</button><button type="button" aria-pressed="false" data-on="windows">Windows</button><button type="button" aria-pressed="false" data-on="mac">Mac</button><button type="button" aria-pressed="false" data-on="phone">Phone</button>
     </div>
@@ -51,12 +51,24 @@
       <button type="button" class="button">Show all guides</button>
     </div>
     <ul class="guides">
+      <li class="guide" id="video" data-words="video|videos|animation|openmontage|opuscar|shorts studio|visualize|scrolltide|वीडियो" data-on="windows mac">
+        <div class="reel">
+          <img src="img/reel-video.webp" width="540" height="960" alt="">
+        </div>
+        <div class="about">
+          <p class="stamp"><span class="word">Video</span><span class="new">New</span></p>
+          <h3>Turn Claude into an animation studio</h3>
+          <p>One message adds free tools that make cartoon Shorts, films and 3D lessons. Then you ask for a film.</p>
+          <p class="needs">Mac, Windows. Needs a paid Claude plan.</p>
+          <p class="go"><a class="button" href="video/" aria-label="Open guide: Turn Claude into an animation studio">Open guide</a><a class="button plain" href="https://github.com/fahniazz/shorts-studio-skills" target="_blank" rel="noopener" aria-label="GitHub for the Video guide"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.530 15.590c.4.070.55-.170.55-.380v-1.490c-2.230.480-2.690-.940-2.690-.940-.360-.930-.890-1.170-.890-1.170-.730-.5.050-.490.050-.490.8.060 1.230.830 1.230.830.710 1.220 1.870.870 2.330.660.070-.520.280-.870.5-1.070-1.770-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820a7.600 7.600 0 0 1 4 0c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480v2.200c0 .210.150.460.550.380A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a></p>
+        </div>
+      </li>
       <li class="guide" id="skills" data-words="skills|skill|plugkit|claude skills|skills.sh|स्किल्स" data-on="windows mac">
         <a class="reel" href="https://www.instagram.com/reel/Dhfxi-Iu5H8/" target="_blank" rel="noopener" aria-label="Watch the Skills reel">
           <img src="img/reel-skills.webp" width="540" height="960" alt="">
         </a>
         <div class="about">
-          <p class="stamp"><span class="word">Skills</span><span class="new">New</span></p>
+          <p class="stamp"><span class="word">Skills</span></p>
           <h3>Teach Claude five new jobs</h3>
           <p>One message adds the five most-installed skills of 2026. Then PlugKit can post what you make.</p>
           <p class="needs">Mac, Windows. Needs a paid Claude plan.</p>
@@ -65,7 +77,7 @@
       </li>
       <li class="guide" id="aws" data-words="aws|amplify|amazon|vercel|supabase|hosting|एडब्ल्यूएस" data-on="windows mac">
         <a class="reel" href="https://www.instagram.com/reel/DhcLKFIJzmC/" target="_blank" rel="noopener" aria-label="Watch the AWS reel">
-          <img src="img/reel-aws.webp" width="540" height="960" alt="">
+          <img src="img/reel-aws.webp" width="540" height="960" alt="" loading="lazy">
         </a>
         <div class="about">
           <p class="stamp"><span class="word">AWS</span></p>
