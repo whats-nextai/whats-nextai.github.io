@@ -1,0 +1,5 @@
+/* The reel's eight slabs, then the order as a numbered list; the 160 concepts sit in closed cards. */
+.seam .before img { display: block; width: 100%; height: auto; }
+.order { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; font-size: 15px; }
+.order b { color: var(--quiet); margin-right: 8px; font-variant-numeric: tabular-nums; }
+.concepts { columns: 2; column-gap: 16px; margin: 0 0 10px; padding-left: 18px; font-size: 15px; line-height: 1.45; }
