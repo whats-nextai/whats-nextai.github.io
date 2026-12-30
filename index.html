@@ -42,7 +42,7 @@
         <button>Find</button>
       </div>
     </form>
-    <h2><span id="all" aria-live="polite">All 14 guides</span></h2>
+    <h2><span id="all" aria-live="polite">All 15 guides</span></h2>
     <div class="devices" role="group" aria-label="Show guides for">
       <button type="button" aria-pressed="true" data-on="">Any device</button><button type="button" aria-pressed="false" data-on="windows">Windows</button><button type="button" aria-pressed="false" data-on="mac">Mac</button><button type="button" aria-pressed="false" data-on="phone">Phone</button>
     </div>
@@ -51,12 +51,24 @@
       <button type="button" class="button">Show all guides</button>
     </div>
     <ul class="guides">
+      <li class="guide" id="magi" data-words="magi|gpu|magi-2|magi 2|magi-2.5|higgsfield|gpu rental|मैजी" data-on="windows mac">
+        <div class="reel">
+          <img src="img/reel-magi.webp" width="540" height="960" alt="">
+        </div>
+        <div class="about">
+          <p class="stamp"><span class="word">Magi</span><span class="new">New</span></p>
+          <h3>Run Magi-2 from your PC with rented GPUs</h3>
+          <p>Connect Higgsfield to Claude, send /gpu magi-2, and approve the rental. Claude runs the model for you.</p>
+          <p class="needs">Mac, Windows. Uses Higgsfield credits. Paid partnership with Higgsfield.</p>
+          <p class="go"><a class="button" href="https://higgsfield.ai/ab/cugton" target="_blank" rel="noopener" aria-label="Open on Higgsfield: Run Magi-2 from your PC with rented GPUs">Open on Higgsfield</a><a class="button plain" href="https://higgsfield.ai/ab/cugton" target="_blank" rel="noopener" aria-label="Website for the Magi guide"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.600" aria-hidden="true"><circle cx="10" cy="10" r="7.800"/><path d="M2.200 10h15.600M10 2.200c2.300 2.200 3.400 4.800 3.400 7.800S12.300 15.600 10 17.800C7.700 15.600 6.600 13 6.600 10S7.700 4.400 10 2.200z"/></svg><span>Website</span></a></p>
+        </div>
+      </li>
       <li class="guide" id="video" data-words="video|videos|animation|openmontage|opuscar|shorts studio|visualize|scrolltide|वीडियो" data-on="windows mac">
         <a class="reel" href="https://www.instagram.com/reel/Dhhe6Oxpcpi/" target="_blank" rel="noopener" aria-label="Watch the Video reel">
           <img src="img/reel-video.webp" width="540" height="960" alt="">
         </a>
         <div class="about">
-          <p class="stamp"><span class="word">Video</span><span class="new">New</span></p>
+          <p class="stamp"><span class="word">Video</span></p>
           <h3>Turn Claude into an animation studio</h3>
           <p>One message adds free tools that make cartoon Shorts, films and 3D lessons. Then you ask for a film.</p>
           <p class="needs">Mac, Windows. Needs a paid Claude plan.</p>
@@ -65,7 +77,7 @@
       </li>
       <li class="guide" id="skills" data-words="skills|skill|plugkit|claude skills|skills.sh|स्किल्स" data-on="windows mac">
         <a class="reel" href="https://www.instagram.com/reel/Dhfxi-Iu5H8/" target="_blank" rel="noopener" aria-label="Watch the Skills reel">
-          <img src="img/reel-skills.webp" width="540" height="960" alt="">
+          <img src="img/reel-skills.webp" width="540" height="960" alt="" loading="lazy">
         </a>
         <div class="about">
           <p class="stamp"><span class="word">Skills</span></p>
