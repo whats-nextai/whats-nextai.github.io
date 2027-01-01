@@ -1,0 +1,8 @@
+/* The reel's folder, then one line per tool: its name, who makes it, what it does. */
+.seam .before img { display: block; width: 100%; height: auto; }
+.tools { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 14px; font-size: 15px; line-height: 1.300; }
+.tools li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding-bottom: 14px; border-bottom: 1px solid #d2d2d7; }
+.tools li:last-child { border-bottom: 0; padding-bottom: 0; }
+.tools b { font-size: 17px; }
+.tools span { color: var(--quiet); }
+.tools p { grid-column: 1 / -1; margin: 0; }
